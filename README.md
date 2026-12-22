@@ -1,11 +1,16 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:172554,100:2563eb&height=230&section=header&text=Emirhan%20G%C3%B6rmez&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Full-Stack%20%26%20Mobile%20Developer&descAlignY=55&descSize=18" />
 
-<a href="https://github.com/Emirhangormez">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Computer+Programming+Student;Full-Stack+Developer;Mobile+Application+Developer;Game+Development;AI-Powered+Software+Development;Building+Modern+Digital+Products;Turning+Ideas+Into+Reality" alt="Developer Introduction" />
-</a>
+
+<h1>Emirhan Görmez</h1>
+
+<h3>Full-Stack & Mobile Developer</h3>
+
+<p>Computer Programming Student · Digital Product Developer</p>
+
+<p>Web Development | Mobile Apps | AI | E-Commerce</p>
+
 
 <br/>
 
